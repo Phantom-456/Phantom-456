@@ -1,37 +1,79 @@
+<div align="center">
+
+```text
+ashiq_os starting
+[ ok ] content loaded, 9 apps
+[ ok ] simulation scene queued
+[ ok ] robot arm calibrated
+[ ok ] ready
+```
+
 # Mohammed Ashiq
 
-**Making robots intelligent.**
+### Making robots intelligent.
 
-Robotics, control and cloud engineer from Coimbatore, India. I build robots simulation-first: digital twins, ROS pipelines and learned controllers, tested in simulation before they touch hardware. By day I engineer cloud applications, data pipelines and AI automation at Presidio. Next step: an MS in control science and engineering, then doctoral research.
+Robots built simulation-first, and the agents that run beside them.
 
-**Portfolio:** [phantom-456.github.io](https://phantom-456.github.io) · **LinkedIn:** [ashiqfmohammed](https://www.linkedin.com/in/ashiqfmohammed/)
+[![Boot Ashiq OS](https://img.shields.io/badge/boot-Ashiq_OS-e5702f?style=for-the-badge&labelColor=14100d)](https://phantom-456.github.io)
+[![LinkedIn](https://img.shields.io/badge/linkedin-ashiqfmohammed-e5702f?style=for-the-badge&labelColor=14100d)](https://www.linkedin.com/in/ashiqfmohammed/)
 
-## Now
+</div>
 
-- Building **ReconfigureAI**: factory footage in, robot change-setup out, previewed on an NVIDIA Isaac Sim digital twin ([details on the portfolio](https://phantom-456.github.io); code is private).
-- Studying control theory and state estimation.
-- Researching how far the reasoning of language models can be mapped and predicted.
+```console
+ashiq@os:~$ whoami
+Mohammed Ashiq
+Robotics, control and cloud engineer. Coimbatore, India.
+Cloud engineer at Presidio by day; robots, twins and agents by night.
 
-## Research interests
+ashiq@os:~$ ros2 topic list
+/parameter_events
+/mobile_manipulator
+/rescue_drone
+/human_tracking
+/rosout
 
-- Control of robot manipulators and mobile robots
-- Simulation-first robotics and digital twins (NVIDIA Isaac Sim, MuJoCo, Gazebo)
-- Learning-based control and vision-language-action models
-- How predictable the reasoning of language models is
+ashiq@os:~$ cat now.txt
+> building ReconfigureAI: factory footage in, robot change-setup out
+> studying control theory and state estimation
+> poking at whether a language model's reasoning can be predicted
+```
 
-## Selected public work
+## `ls projects --public`
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [ThoughtSpace](https://github.com/Phantom-456/ThoughtSpace) | Pre-registered experiments on whether a language model's reasoning path can be mapped and predicted | Python, statistics |
-| [Instant Browser](https://github.com/Phantom-456/instant-browser) | A small browser window one hotkey away, for Mac and Windows | Electron, TypeScript |
-| [PID](https://github.com/Phantom-456/PID) | PID controller class for ROS 1 nodes, with windup guard and output limits | Python, ROS |
+| | Project | What it does |
+| :-: | --- | --- |
+| 🧠 | [**ThoughtSpace**](https://github.com/Phantom-456/ThoughtSpace) | Pre-registered experiments: can the reasoning path of a language model be mapped and predicted? |
+| ⚡ | [**Instant Browser**](https://github.com/Phantom-456/instant-browser) | A small browser window one hotkey away. Search, read, close. Mac and Windows. |
+| 🎛️ | [**PID**](https://github.com/Phantom-456/PID) | PID controller class for ROS 1 nodes, with windup guard and output limits. |
 
-Private work (ReconfigureAI, CellTwin digital twin, Proxy agent authorization, the e-Yantra 2020 mobile manipulator) is described on the [portfolio](https://phantom-456.github.io).
+## `ls projects --private`
 
-## Education and credentials
+The rest live behind the curtain. Open them on the desktop at **[phantom-456.github.io](https://phantom-456.github.io)**.
 
-- B.E. Electronics and Communication Engineering, Kongu Engineering College
-- NVIDIA-Certified Associate: Generative AI LLMs (NCA-GENL), 2026
-- AWS Certified Solutions Architect, Associate, 2025
-- e-Yantra Robotics Competition, IIT Bombay: rescue drone (2019), mobile manipulator (2020)
+| | Project | Status |
+| :-: | --- | --- |
+| 🏭 | **ReconfigureAI**: factory footage to a validated digital twin and robot change-setup | in development |
+| 🦾 | **CellTwin**: a digital twin of an automated assembly cell | built, v1.1.2 |
+| 🛡️ | **Proxy**: authorization for AI agents that act on physical systems | MVP built |
+| 🗂️ | **MFMA**: a personal command center that AI agents can work inside | in daily use |
+
+## `skills`
+
+```text
+robotics   ROS 2 · Isaac Sim · Gazebo · OpenUSD · SLAM · sensor fusion · control
+ml         PyTorch · TensorFlow · computer vision
+agents     agent orchestration · MCP servers · hybrid retrieval
+cloud      AWS · Azure · Docker · Kubernetes · CI/CD
+code       Python · TypeScript · C++ · C · SQL
+```
+
+<div align="center">
+
+```console
+ashiq@os:~$ sudo make me a sandwich
+nice try. This system only has read access.
+```
+
+<sub>Type <code>help</code> in the terminal at <a href="https://phantom-456.github.io">phantom-456.github.io</a> for more.</sub>
+
+</div>
